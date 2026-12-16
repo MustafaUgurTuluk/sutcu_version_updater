@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.0.3",
+  "version": "1.1.0",
   "repository": "MustafaUgurTuluk/sutcu_version_updater",
-  "asset": "SutcuAdminPanel-1.0.3.zip",
-  "size": 87196185,
-  "sha256": "fc9416425866d6fb8e65f98244f6b6c08adb670916b9bef7c0cacec0e9bb6ec8"
+  "asset": "SutcuAdminPanel-1.1.0.zip",
+  "size": 87193818,
+  "sha256": "6352786e3f7200a9ead5f031c7ab4bb8f388e6ec298afe278f4f278bf0df6f36"
 }
